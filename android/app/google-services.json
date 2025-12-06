@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "264248860647",
+    "project_id": "app-tec-mov",
+    "storage_bucket": "app-tec-mov.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264248860647:android:b99d037663de35c95ee742",
+        "android_client_info": {
+          "package_name": "br.com.firebase.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA665Je13uKaqplu1TtiYI4JB3lQNHLjf8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264248860647:android:f5a2dc6629771b9b5ee742",
+        "android_client_info": {
+          "package_name": "com.example.project_dsm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA665Je13uKaqplu1TtiYI4JB3lQNHLjf8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
